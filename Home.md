@@ -3,22 +3,59 @@
 
 1. Lo primero que debemos hacer es descargar el archivo de WordPress local desde la página web oficial.
 [Imagen1](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG)
+
 2. Cuando tengamos el .zip descargado, lo descomprimimos y de momento no hacemos nada más con esto.
+
+
 3. Descargar Xampp, en mi caso en Windows 10 64 bits.
+
+
 4. Para comenzar a instalar Xampp, lo ejecutamos.
+
+
 5. Aquí tenemos todo lo que Xampp nos va a instalar. En un principio lo voy a dejar todo, pero con el php, el MySQL y algunos más sería suficiente.
+
+
 6. Seleccionamos dónde queremos instalar Xampp
+
+
 7. Seleccionamos el idioma, en mi caso en inglés.
+
+
 8. Continuamos y comenzamos la instalación
+
+
 9. Una vez instalado, ya podremos utilizar el panel de control de Xampp.
+
+
 10. Para que WordPress local funcione, debemos cerrar el panel de control de Xampp, iniciarlo como administrador, instalarnos los módulos de Apache y MySQL haciendo clic en las “X” de color rojo para que se conviertan en un tic de color verde y los ejecutamos haciendo clic en el botón de “Start”.
+
+
 11. Si se nos ha instalado correctamente el Xamp y los dos módulos, al buscar “localhost./dashboard/” en nuestro navegador nos deberá salir esto con nuestra versión de Xampp.
+
+
 12. Lo siguiente que debemos hacer es entrar en los archivos donde hemos instalado Xampp y entrar en la carpeta “htdocs”. Una vez dentro, creamos una carpeta para simular una página web, en mi caso, he puesto el nombre “testweb”.
+
+
 13. Lo siguiente que debemos hacer es una base de datos MySQL para la instalación de WordPress. Para hacer esto, hacemos clic en “Admin” en el módulo de MySQL. 
+
+
 14. Lo siguiente que debemos hacer es hacer clic en el botón de arriba llamado “Base de datos” y crear una nueva Base de datos. Introducimos un nombre, en mi caso TestWeb, y la creamos.
+
+
 15. Una vez creada esta Base de datos, nos dirigimos de nuevo a la carpeta creada dentro de los archivos de Xampp (en mi caso era testweb) y allí dentro descomprimimos el .zip descargado de la página oficial de WordPress local.
+
+
 16. Una vez se haya descomprimido, buscamos la página “localhost./testweb”, que es la carpeta donde hemos descomprimido el WordPress local y nos tiene que aparecer esto. Hacemos clic en “Vamos a ello” y proseguimos con la instalación.
+
+
 17. Una vez dentro del menú para comenzar a configurar el WordPress local, en el nombre de la Base de datos introducimos exactamente el mismo nombre de la Base de datos que hemos creado anteriormente en phpMyAdmin. En nombre de usuario ponemos “root” y la contraseña la dejamos en blanco. Los demás campos los dejamos tal cual se encuentran.
+
+
 18. Si todo ha salido bien, nos tendrá que aparecer esto. Ejecutamos la instalación.
+
+
 19. Al introducir un par de datos más para introducir tu correo electrónico, hacer una cuenta, etc, aceptamos y ya tendremos instalado correctamente el WordPress local.
+
+
 20. Cuando salgamos y queramos volver a entrar para continuar editando nuestra página web, debemos abrir Xampp, ejecutar los módulos de Apache y MySQL y buscar en el navegador “localhost/TestWeb”. En mi caso es TestWeb. 
