@@ -1,7 +1,7 @@
 # Documentación WordPress Local
 ### UF3A4-wordpress-EricMolina
 
-1. Lo primero que debemos hacer es descargar el archivo de WordPress local desde la página web oficial.
+1. Para comenzar con la instalación de WordPress en local, primero que debemos hacer es descargar el archivo de WordPress local desde la página web oficial.
 [Imagen1](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG)
 
 2. Cuando tengamos el .zip descargado, lo descomprimimos y de momento no hacemos nada más con esto.
