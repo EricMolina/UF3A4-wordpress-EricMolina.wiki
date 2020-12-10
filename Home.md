@@ -92,10 +92,10 @@
 
 
 
-19. Al introducir un par de datos más para introducir tu correo electrónico, hacer una cuenta, etc, aceptamos y ya tendremos instalado correctamente el WordPress local.
+19. Después, nos aparecerán casillas para introducir un par de datos, como tu correo electrónico, hacer una cuenta, etc, aceptamos y ya tendremos instalado correctamente el WordPress local.
 ![Imagen19](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/19.JPG)
 
 
 
-20. Cuando salgamos y queramos volver a entrar para continuar editando nuestra página web, debemos abrir Xampp, ejecutar los módulos de Apache y MySQL y buscar en el navegador “localhost/TestWeb”. En mi caso es TestWeb. 
+20. Cuando salgamos y queramos volver a entrar para continuar editando nuestra página web, debemos abrir Xampp, ejecutar los módulos de Apache y MySQL y buscar en el navegador "localhost" +"/NombreDeTuCarpeta". En mi caso es TestWeb, en mi caso "localhost/TestWeb". 
 ![Imagen20](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/20.JPG)
