@@ -22,12 +22,12 @@
 
 
 
-5. Aquí tenemos todo lo que Xampp nos va a instalar. En un principio lo voy a dejar todo, pero con el php, el MySQL y algunos más sería suficiente.
+5. Aquí tenemos todo lo que Xampp nos va a instalar. En un principio lo voy a dejar todo, pero con el phpMyAdmin, el MySQL y algunos más sería suficiente.
 ![Imagen5](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/5.JPG)
 
 
 
-6. Seleccionamos dónde queremos instalar Xampp
+6. Llegados a este punto, tenemos que seleccionar la carpeta en dónde queremos instalar la aplicación Xampp.
 ![Imagen6](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/6.JPG)
 
 
