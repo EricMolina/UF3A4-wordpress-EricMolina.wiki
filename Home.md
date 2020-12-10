@@ -1,23 +1,23 @@
 # Documentación WordPress Local
 ### UF3A4-wordpress-EricMolina
 
-1. Para comenzar con la instalación de WordPress en local, primero que debemos hacer es descargar el archivo de WordPress local desde la página web oficial.
+1. Para comenzar con la instalación de WordPress en local, primero que debemos hacer es descargar el archivo de WordPress local desde la página web oficial, en mi caso, he instalado la versión 5.5.3.
 
 ![Imagen1](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG)
 
 
 
-2. Cuando tengamos el .zip descargado, lo descomprimimos y de momento no hacemos nada más con esto.
+2. Cuando tengamos el .zip descargado, lo descomprimimos donde queramos y de momento no hacemos nada más con esto.
 ![Imagen2](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/2.JPG)
 
 
 
-3. Descargar Xampp, en mi caso en Windows 10 64 bits.
+3. El tercer paso será descargar el ejecutable de Xampp, en mi caso la versión 7.4.13 para Windows 10 64 bits.
 ![Imagen3](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/3.JPG)
 
 
 
-4. Para comenzar a instalar Xampp, lo ejecutamos.
+4. Para comenzar a instalar Xampp en nuestro Sistema Operativo, ejecutamos el ejecutable instalado previamente.
 ![Imagen4](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/4.JPG)
 
 
