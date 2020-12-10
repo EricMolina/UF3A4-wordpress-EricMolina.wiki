@@ -32,17 +32,17 @@
 
 
 
-7. Seleccionamos el idioma, en mi caso en inglés.
+7. Seleccionamos el idioma, en mi caso he seleccionado el inglés, ya que no existe la opción de español.
 ![Imagen7](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/7.JPG)
 
 
 
-8. Continuamos y comenzamos la instalación
+8. Continuamos y comenzamos la instalación de esta aplicación.
 ![Imagen8](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/8.JPG)
 
 
 
-9. Una vez instalado, ya podremos utilizar el panel de control de Xampp.
+9. Una vez instalado, ya podremos utilizar y abrir el panel de control de Xampp.
 ![Imagen9](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/9.JPG)
 
 
@@ -57,7 +57,7 @@
 
 
 
-12. Lo siguiente que debemos hacer es entrar en los archivos donde hemos instalado Xampp y entrar en la carpeta “htdocs”. Una vez dentro, creamos una carpeta para simular una página web, en mi caso, he puesto el nombre “testweb”.
+12. Lo siguiente que debemos hacer es entrar en los archivos donde hemos instalado Xampp y entrar en la carpeta “htdocs”, en mi caso la dirección de esta carpeta es "G:\SMX2\Xampp\htdocs". Una vez dentro, creamos una carpeta para simular una página web, en mi caso, he puesto el nombre “testweb”.
 ![Imagen12](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/12.JPG)
 
 
@@ -67,17 +67,17 @@
 
 
 
-14. Lo siguiente que debemos hacer es hacer clic en el botón de arriba llamado “Base de datos” y crear una nueva Base de datos. Introducimos un nombre, en mi caso TestWeb, y la creamos.
+14. Una vez dentro de la base de datos MySQL, tenemos que hacer clic en el botón de arriba llamado “Base de datos” y crear una nueva Base de datos. Introducimos un nombre, en mi caso TestWeb, y la creamos.
 ![Imagen14](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/14.JPG)
 
 
 
-15. Una vez creada esta Base de datos, nos dirigimos de nuevo a la carpeta creada dentro de los archivos de Xampp (en mi caso era testweb) y allí dentro descomprimimos el .zip descargado de la página oficial de WordPress local.
+15. Una vez creada esta Base de datos, nos dirigimos de nuevo a la carpeta creada dentro de "htdocs" en los archivos de Xampp (en mi caso era testweb) y allí dentro descomprimimos el .zip descargado de la página oficial de WordPress local.
 ![Imagen15](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/15.JPG)
 
 
 
-16. Una vez se haya descomprimido, buscamos la página “localhost./testweb”, que es la carpeta donde hemos descomprimido el WordPress local y nos tiene que aparecer esto. Hacemos clic en “Vamos a ello” y proseguimos con la instalación.
+16. Una vez se haya descomprimido, buscamos en nuestro navegador la página “localhost./testweb”, que es la carpeta donde hemos descomprimido el WordPress local y nos tiene que aparecer esto. Hacemos clic en “Vamos a ello” y proseguimos con la instalación.
 ![Imagen16](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/16.JPG)
 
 
