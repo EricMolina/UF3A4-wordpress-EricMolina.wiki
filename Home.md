@@ -1,6 +1,7 @@
-# Documentación WordPress Local
-## Guía para Sistema Operativo de Windows 10 64 bits.
-### UF3A4-wordpress-EricMolina
+
+<H1 align="center"> Documentación para instalar Wordpress en local </H1>
+<H2 align="center"> Guía para Sistema Operativo de Windows 10 64 bits </H2>
+<H3 align="center"> UF3A4-wordpress-EricMolina </H3>
 
 Los requisitos para comenzar con la instalación son:
 
