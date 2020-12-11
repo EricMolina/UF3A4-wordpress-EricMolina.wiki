@@ -2,8 +2,9 @@
 ### UF3A4-wordpress-EricMolina
 
 1. Para comenzar con la instalación de WordPress en local, primero que debemos hacer es descargar el archivo de WordPress local desde la página web oficial, en mi caso, he instalado la versión 5.5.3.
-
-![Imagen1](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG)
+<p align="center">
+<img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
+</p>
 
 
 
@@ -99,3 +100,6 @@
 
 20. Cuando salgamos y queramos volver a entrar para continuar editando nuestra página web, debemos abrir Xampp, ejecutar los módulos de Apache y MySQL y buscar en el navegador "localhost" +"/NombreDeTuCarpeta". En mi caso es TestWeb, en mi caso "localhost/TestWeb". 
 ![Imagen20](https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/20.JPG)
+
+
+### Glosario
