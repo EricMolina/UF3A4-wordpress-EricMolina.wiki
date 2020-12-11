@@ -4,7 +4,7 @@
 1. Para comenzar con la instalación de WordPress en local, primero que debemos hacer es descargar el archivo de WordPress local desde la página web oficial, en mi caso, he instalado la versión 5.5.3.
 <p align="center">
 <img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
-with="10%" height="10%">
+<with="10%" height="10%">
 </p>
 
 
