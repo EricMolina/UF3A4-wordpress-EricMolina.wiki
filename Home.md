@@ -180,5 +180,5 @@ Te permiten añadir bloques de texto, imágenes, enlaces, menús y demás conten
 
 # Documentación Oficial
 
-> [how-to-install-wordpress](https://wordpress.org/support/article/how-to-install-wordpress/)
-> [first-steps-with-wordpress](https://wordpress.org/support/article/first-steps-with-wordpress/)
+> 1. [how-to-install-wordpress](https://wordpress.org/support/article/how-to-install-wordpress/)
+> 1. [first-steps-with-wordpress](https://wordpress.org/support/article/first-steps-with-wordpress/)
