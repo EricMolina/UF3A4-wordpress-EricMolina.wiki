@@ -142,51 +142,32 @@ width="60%" height="60%"
 width="60%" height="60%"
 </p>
 
-
-
-
+#
+#
+#
 
 # Glosario
 
-## Back end
+### Back end
+Es la parte de la app que el usuario final no puede ver. Su función es acceder a la información que se solicita, a través de la app, para luego combinarla y devolverla al usuario final.
+
+### Front end
 
 
-## Front end
+### Database
 
 
-## Database
+### PHP
 
 
-## PHP
+### phpMyAdmin
 
 
-## phpMyAdmin
+### Role
 
 
-## Role
+### Web Server
 
 
-## Web Server
-
-
-## Widget en WordPress
-
-
-## 
-
-
-## 
-
-
-## 
-
-
-## 
-
-
-## 
-
-
-## 
-
+### Widget en WordPress
 
