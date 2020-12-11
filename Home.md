@@ -143,18 +143,17 @@ width="60%" height="60%"
 </p>
 
 #
-#
-#
 
 # Glosario
 
 ### Back end
-Es la parte de la app que el usuario final no puede ver. Su función es acceder a la información que se solicita, a través de la app, para luego combinarla y devolverla al usuario final.
+Es la parte de la apliación que el usuario no puede ver. Su función es acceder a la información que se solicita, a través de la aplicación, para luego combinarla y devolverla al usuario .
 
 ### Front end
-
+Es la parte de una aplicación que interactúa con los usuarios, la parte que estos pueden ver.
 
 ### Database
+Una base de datos permite almacenar gran número de información de una forma organizada para su futura consulta, realización de busquedas, nuevo ingreso de datos, etc.
 
 
 ### PHP
