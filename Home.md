@@ -148,28 +148,28 @@ width="60%" height="60%"
 
 # Glosario
 
-## 
+## Back end
 
 
-## 
+## Front end
 
 
-## 
+## Database
 
 
-## 
+## PHP
 
 
-## 
+## phpMyAdmin
 
 
-## 
+## Role
 
 
-## 
+## Web Server
 
 
-## 
+## Widget en WordPress
 
 
 ## 
