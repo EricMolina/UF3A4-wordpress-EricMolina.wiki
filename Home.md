@@ -160,10 +160,10 @@ Es la parte de la apliación que el usuario no puede ver. Su función es acceder
 Es la parte de una aplicación que interactúa con los usuarios, la parte que estos pueden ver. En WordPress se podría expresar como todo lo que el usuario acaba viendo en la página web.
 
 ### Database
-Una base de datos permite almacenar gran número de información de una forma organizada para su futura consulta, realización de busquedas, nuevo ingreso de datos, etc. En WordPress local sería el MySQL que estamos utilizando gracias a la aplicación XAMPP. 
+Una base de datos permite almacenar mucha información organizadamente para su consulta, realización de búsquedas, nuevo ingreso de datos, etc. En WordPress local sería el MySQL que estamos utilizando gracias a la aplicación XAMPP. 
 
 ### PHP
-Es un lenguaje de programación interpretado que se utiliza para la generación de páginas web de forma dinámica. Éste código se ejecuta al lado del servidor y se incrusta dentro del código HTML. En WordPress se podría expresar como la programación que se le puede aplicar a los códigos HTML.
+Es un lenguaje de programación que se utiliza para la creación de páginas web dinámicamente. Éste código se ejecuta al lado del servidor y se inserta dentro del código HTML. En WordPress se podría expresar como la programación que se le puede aplicar a los códigos HTML.
 
 ### phpMyAdmin
 Es una herramienta que se ofrece desde los paneles de control cPanel de los alojamientos web de HOSTINET con la que podremos manejar y administrar nuestras bases de datos MySQL. Se pueden crear, eliminar, modificar bases de datos así como gestionar las tablas de las mismas. 
