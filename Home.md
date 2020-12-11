@@ -2,7 +2,7 @@
 ## Guía para Sistema Operativo de Windows 10 64 bits.
 ### UF3A4-wordpress-EricMolina
 
-Los requisitos para comenzar con la instalación es:
+Los requisitos para comenzar con la instalación son:
 
 > 1. Tener Windows 10 64 bits
 > 1. Poder conseguir la versión de Xampp 7.0 o superior
