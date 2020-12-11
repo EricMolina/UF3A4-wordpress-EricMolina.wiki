@@ -154,13 +154,13 @@ width="60%" height="60%"
 # Glosario
 
 ### Back end
-Es la parte de la apliación que el usuario no puede ver. Su función es acceder a la información que se solicita, a través de la aplicación, para luego combinarla y devolverla al usuario .
+Es la parte de la apliación que el usuario no puede ver. Su función es acceder a la información que se solicita, a través de la aplicación, para luego combinarla y devolverla al usuario. En WordPress se podría expresar como los datos HTML que están ocultos solamente para el desarrollador de la página web.
 
 ### Front end
-Es la parte de una aplicación que interactúa con los usuarios, la parte que estos pueden ver.
+Es la parte de una aplicación que interactúa con los usuarios, la parte que estos pueden ver. En WordPress se podría expresar como todo lo que el usuario acaba viendo en la página web.
 
 ### Database
-Una base de datos permite almacenar gran número de información de una forma organizada para su futura consulta, realización de busquedas, nuevo ingreso de datos, etc.
+Una base de datos permite almacenar gran número de información de una forma organizada para su futura consulta, realización de busquedas, nuevo ingreso de datos, etc. En WordPress local sería el MySQL que estamos utilizando gracias a la aplicación XAMPP.
 
 
 ### PHP
