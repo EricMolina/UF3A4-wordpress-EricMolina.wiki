@@ -1,4 +1,5 @@
 # Documentación WordPress Local
+## Guía para Sistema Operativo de Windows 10 64 bits.
 ### UF3A4-wordpress-EricMolina
 
 1. Para comenzar con la instalación de WordPress en local, primero que debemos hacer es descargar el archivo de WordPress local desde la página web oficial, en mi caso, he instalado la versión 5.5.3.
