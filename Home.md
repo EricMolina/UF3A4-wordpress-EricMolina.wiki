@@ -12,6 +12,7 @@ width="60%" height="60%"
 2. Cuando tengamos el .zip descargado, lo descomprimimos donde queramos y de momento no hacemos nada más con esto.
 <p align="center">
 <img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/2.JPG"
+width="60%" height="60%"
 </p>
 
 
