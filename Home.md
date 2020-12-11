@@ -8,7 +8,7 @@ Los requisitos para comenzar con la instalación son:
 > 1. Poder conseguir la versión de Xampp 7.0 o superior
 > 1. Poder conseguir la versión de WordPress 7.0 o superior
 
-Cabe recalcar que la documentación oficial de WordPress en local sólo está disponible en el idioma Inglés, Francés.
+Cabe recalcar que la documentación oficial de WordPress en local sólo está disponible en el idioma Inglés y Francés.
 1. Para comenzar con la instalación de WordPress en local, primero que debemos hacer es descargar el archivo de WordPress local desde la página web oficial, en mi caso, he instalado la versión 5.5.3.
 <p align="center">
 <img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
@@ -176,3 +176,9 @@ Es un programa que utiliza HTTP para servir los archivos que forman páginas Web
 
 ### Widget en WordPress
 Te permiten añadir bloques de texto, imágenes, enlaces, menús y demás contenido en la web de una manera rápida y fácil de editar.
+
+
+# Documentación Oficial
+
+> [how-to-install-wordpress](https://wordpress.org/support/article/how-to-install-wordpress/)
+> [first-steps-with-wordpress](https://wordpress.org/support/article/first-steps-with-wordpress/)
