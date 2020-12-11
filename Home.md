@@ -178,7 +178,7 @@ Es un programa que utiliza HTTP para servir los archivos que forman páginas Web
 Te permiten añadir bloques de texto, imágenes, enlaces, menús y demás contenido en la web de una manera rápida y fácil de editar.
 
 
-# Documentación Oficial
+# Referencias
 
-> 1. [how-to-install-wordpress](https://wordpress.org/support/article/how-to-install-wordpress/)
-> 1. [first-steps-with-wordpress](https://wordpress.org/support/article/first-steps-with-wordpress/)
+> * [how-to-install-wordpress](https://wordpress.org/support/article/how-to-install-wordpress/)
+> * [first-steps-with-wordpress](https://wordpress.org/support/article/first-steps-with-wordpress/)
