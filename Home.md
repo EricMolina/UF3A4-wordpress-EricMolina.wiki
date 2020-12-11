@@ -8,7 +8,7 @@ Los requisitos para comenzar con la instalación son:
 > 1. Poder conseguir la versión de Xampp 7.0 o superior
 > 1. Poder conseguir la versión de WordPress 7.0 o superior
 
-Cabe recalcar que la documentación oficial de WordPress en local sólo está disponible en el idioma Inglés.
+Cabe recalcar que la documentación oficial de WordPress en local sólo está disponible en el idioma Inglés, Francés.
 1. Para comenzar con la instalación de WordPress en local, primero que debemos hacer es descargar el archivo de WordPress local desde la página web oficial, en mi caso, he instalado la versión 5.5.3.
 <p align="center">
 <img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/1.JPG"
@@ -170,10 +170,10 @@ Es un lenguaje de programación interpretado que se utiliza para la generación 
 Es una herramienta que se ofrece desde los paneles de control cPanel de los alojamientos web de HOSTINET con la que podremos manejar y administrar nuestras bases de datos MySQL. Se pueden crear, eliminar, modificar bases de datos así como gestionar las tablas de las mismas.
 
 ### Role
-
+Un rol consiste en una función principal de un servidor, en un servidor se pueden instalar una o varios roles según decidan los administradores del sistema. Cada rol puede incluir uno o varios servicios o elementos de instalación opcionales.
 
 ### Web Server
-
+Es un programa que utiliza HTTP para servir los archivos que forman páginas Web a los usuarios, en respuesta a sus solicitudes, que son reenviados por los clientes HTTP de sus ordenadores.
 
 ### Widget en WordPress
-
+Te permiten añadir bloques de texto, imágenes, enlaces, menús y demás contenido en la web de una manera rápida y fácil de editar.
