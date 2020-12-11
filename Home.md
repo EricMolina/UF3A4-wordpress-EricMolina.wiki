@@ -30,7 +30,7 @@ width="60%" height="60%"
 </p>
 
 
-5. Aquí tenemos todo lo que Xampp nos va a instalar. En un principio lo voy a dejar todo, pero con el phpMyAdmin, el MySQL y algunos más sería suficiente.
+5. Aquí tenemos todo lo que Xampp nos va a instalar. En un principio lo voy a dejar todo, pero con el phpMyAdmin (versión 7.4.13), el MySQL (versión 7.4.13) y algunos más sería suficiente.
 <p align="center">
 <img src="https://github.com/EricMolina/UF3A4-wordpress-EricMolina/blob/main/5.JPG"
 width="60%" height="60%"
