@@ -173,7 +173,7 @@ Es un lenguaje de programación que se utiliza para la creación de páginas web
 Es una herramienta que se ofrece desde los paneles de control cPanel de los alojamientos web de HOSTINET con la que podremos manejar y administrar nuestras bases de datos MySQL. Se pueden crear, eliminar, modificar bases de datos así como gestionar las tablas de las mismas. 
 
 ### Role
-Un rol consiste en una función principal de un servidor, en un servidor se pueden instalar una o varios roles según decidan los administradores del sistema. Cada rol puede incluir uno o varios servicios o elementos de instalación opcionales.
+Es una función principal de un servidor, en un servidor los administradores pueden instalar uno o varios roles. Cada rol puede incluir uno o varios servicios o elementos de instalación opcionales, que seguramente tengas que usar más de uno de estos mismos para que tu servidor realice la función que desees.
 
 ### Web Server
 Es un programa que utiliza HTTP para servir los archivos que forman páginas Web a los usuarios, en respuesta a sus solicitudes, que son reenviados por los clientes HTTP de sus ordenadores.
