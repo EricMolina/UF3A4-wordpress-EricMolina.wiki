@@ -163,6 +163,9 @@ Es la parte de una aplicación que interactúa con los usuarios, la parte que es
 ### Database
 Una base de datos permite almacenar mucha información organizadamente para su consulta, realización de búsquedas, nuevo ingreso de datos, etc. En WordPress local sería el MySQL que estamos utilizando gracias a la aplicación XAMPP. 
 
+### htdocs
+Es la principal herramienta de trabajo que usa Xampp para que introduzcamos todos los archivos de nuestras páginas web. Si no has cambiado la ruta de instalación de Xampp, la ruta de acceso a esta carpeta es " C:\Xampp\htdocs ".
+
 ### PHP
 Es un lenguaje de programación que se utiliza para la creación de páginas web dinámicamente. Éste código se ejecuta al lado del servidor y se inserta dentro del código HTML. En WordPress se podría expresar como la programación que se le puede aplicar a los códigos HTML.
 
