@@ -4,7 +4,7 @@
 <H3 align="center"> UF3A4-wordpress-EricMolina </H3>
 
 Los requisitos para comenzar con la instalación son:
- a
+
 > 1. Tener Windows 10 64 bits
 > 1. Poder conseguir la versión de Xampp 7.0 o superior
 > 1. Poder conseguir la versión de WordPress 7.0 o superior
